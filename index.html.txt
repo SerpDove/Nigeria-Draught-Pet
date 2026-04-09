@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mirrored Draught PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Mirrored Draught PRO</h2>
+
+<div class="controls">
+<button onclick="newGame()">New Game</button>
+<button onclick="playAI()">Play vs Scan 3.1 AI</button>
+<button onclick="multiplayer()">Online Multiplayer</button>
+</div>
+
+<div id="board"></div>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
